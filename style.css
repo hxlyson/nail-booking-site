@@ -1,0 +1,85 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f5f0ff;
+}
+
+header{
+background:#6a0dad;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#4b0082;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#e0b3ff;
+}
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+display:inline-block;
+}
+
+button{
+background:#7b2cbf;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#9d4edd;
+}
+
+input, select{
+padding:8px;
+width:250px;
+margin:10px;
+}
+
+footer{
+background:#4b0082;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:30px;
+}
+img{
+margin:15px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+button{
+background:#7b2cbf;
+color:white;
+font-size:16px;
+}
+
+button:hover{
+background:#9d4edd;
+}

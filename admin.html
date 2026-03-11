@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Bookings</h1>
+
+<div id="bookings"></div>
+
+<script>
+
+let data=JSON.parse(localStorage.getItem("bookings")) || []
+
+let output=""
+
+data.forEach(function(b){
+
+output+=`
+<p>
+Name: ${b.name} <br>
+Service: ${b.service} <br>
+Date: ${b.date} <br>
+Time: ${b.time}
+</p>
+<hr>
+`
+
+})
+
+document.getElementById("bookings").innerHTML=output
+
+</script>
+
+</body>
+</html>
